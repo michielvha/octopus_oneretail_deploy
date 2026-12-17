@@ -1,7 +1,7 @@
 # ---------------------------------------
 # 1) Build Stage
 # ---------------------------------------
-FROM maven:3.10.2-eclipse-temurin-17 AS builder
+FROM maven:3.10.3-eclipse-temurin-17 AS builder
 
 WORKDIR /app
 
